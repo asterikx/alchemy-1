@@ -71,7 +71,7 @@
       "@cloudflare/containers": "^0.3.7",
       "@cloudflare/vite-plugin": "^1.13.12",
       "@cloudflare/workers-types": "^4.20250805.0",
-      "@distilled.cloud/aws": "0.28.2",
+      "@distilled.cloud/aws": "workspace:*",
       "@distilled.cloud/axiom": "0.28.2",
       "@distilled.cloud/cloudflare-rolldown-plugin": "0.13.5",
       "@distilled.cloud/cloudflare-runtime": "0.13.5",
